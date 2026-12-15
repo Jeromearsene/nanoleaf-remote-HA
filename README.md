@@ -3,7 +3,7 @@
 [![CI](https://github.com/Jeromearsene/nanoleaf-remote-HA/actions/workflows/ci.yml/badge.svg)](https://github.com/Jeromearsene/nanoleaf-remote-HA/actions/workflows/ci.yml)
 [![Validate](https://github.com/Jeromearsene/nanoleaf-remote-HA/actions/workflows/validate.yml/badge.svg)](https://github.com/Jeromearsene/nanoleaf-remote-HA/actions/workflows/validate.yml)
 [![Release](https://img.shields.io/github/v/release/Jeromearsene/nanoleaf-remote-HA)](https://github.com/Jeromearsene/nanoleaf-remote-HA/releases)
-[![HACS](https://img.shields.io/badge/HACS-Custom-orange.svg)](https://hacs.xyz)
+[![HACS](https://img.shields.io/badge/HACS-Default-41BDF5.svg)](https://hacs.xyz)
 [![Home Assistant](https://img.shields.io/badge/Home%20Assistant-2025.1%2B-41BDF5.svg)](https://www.home-assistant.io)
 [![Last commit](https://img.shields.io/github/last-commit/Jeromearsene/nanoleaf-remote-HA)](https://github.com/Jeromearsene/nanoleaf-remote-HA/commits/main)
 [![Issues](https://img.shields.io/github/issues/Jeromearsene/nanoleaf-remote-HA)](https://github.com/Jeromearsene/nanoleaf-remote-HA/issues)
@@ -44,7 +44,7 @@ The **Configure** dialog: face calibration, pasting a face table, and the experi
 
 ## Installation
 
-1. In HACS, open ⋮ → **Custom repositories**, add `https://github.com/Jeromearsene/nanoleaf-remote-HA` with type **Integration**, then **Download** *Nanoleaf Remote* (or use the button: [![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Jeromearsene&repository=nanoleaf-remote-HA&category=integration)).
+1. In HACS, search for **Nanoleaf Remote** and select **Download** (or use the button: [![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Jeromearsene&repository=nanoleaf-remote-HA&category=integration)). Not showing up yet? HACS can take a little while to pick up a new default repository — in the meantime, add it as a **custom repository**: open ⋮ → **Custom repositories**, add `https://github.com/Jeromearsene/nanoleaf-remote-HA` with type **Integration**.
 2. Restart Home Assistant.
 3. In **Settings → Devices & services**, the Remote may appear under *Discovered*; otherwise **Add integration → Nanoleaf Remote**.
 4. Choose **Pair with the setup code** and enter the 8-digit code printed on the Remote. Press Submit, then **turn the Remote continuously** for a few seconds: it only advertises while awake, and Home Assistant waits up to 30 s for it.
