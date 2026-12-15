@@ -3,7 +3,7 @@
 [![CI](https://github.com/Jeromearsene/nanoleaf-remote-HA/actions/workflows/ci.yml/badge.svg)](https://github.com/Jeromearsene/nanoleaf-remote-HA/actions/workflows/ci.yml)
 [![Validate](https://github.com/Jeromearsene/nanoleaf-remote-HA/actions/workflows/validate.yml/badge.svg)](https://github.com/Jeromearsene/nanoleaf-remote-HA/actions/workflows/validate.yml)
 [![Release](https://img.shields.io/github/v/release/Jeromearsene/nanoleaf-remote-HA)](https://github.com/Jeromearsene/nanoleaf-remote-HA/releases)
-[![HACS](https://img.shields.io/badge/HACS-Custom-orange.svg)](https://hacs.xyz)
+[![HACS](https://img.shields.io/badge/HACS-Default-41BDF5.svg)](https://hacs.xyz)
 [![Home Assistant](https://img.shields.io/badge/Home%20Assistant-2025.1%2B-41BDF5.svg)](https://www.home-assistant.io)
 [![Last commit](https://img.shields.io/github/last-commit/Jeromearsene/nanoleaf-remote-HA)](https://github.com/Jeromearsene/nanoleaf-remote-HA/commits/main)
 [![Issues](https://img.shields.io/github/issues/Jeromearsene/nanoleaf-remote-HA)](https://github.com/Jeromearsene/nanoleaf-remote-HA/issues)
@@ -44,7 +44,7 @@ La fenêtre **Configurer** : calibration des faces, collage d'une table et mode 
 
 ## Installation
 
-1. Dans HACS, ouvrez ⋮ → **Dépôts personnalisés**, ajoutez `https://github.com/Jeromearsene/nanoleaf-remote-HA` avec le type **Intégration**, puis **Télécharger** *Nanoleaf Remote* (ou utilisez le bouton : [![Ouvrir dans HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Jeromearsene&repository=nanoleaf-remote-HA&category=integration)).
+1. Dans HACS, recherchez **Nanoleaf Remote** et choisissez **Télécharger** (ou utilisez le bouton : [![Ouvrir dans HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Jeromearsene&repository=nanoleaf-remote-HA&category=integration)). Pas encore visible ? HACS peut mettre un peu de temps à référencer un nouveau dépôt par défaut — en attendant, ajoutez-le comme **dépôt personnalisé** : ouvrez ⋮ → **Dépôts personnalisés**, ajoutez `https://github.com/Jeromearsene/nanoleaf-remote-HA` avec le type **Intégration**.
 2. Redémarrez Home Assistant.
 3. Dans **Paramètres → Appareils et services**, la télécommande peut apparaître dans *Découverts* ; sinon **Ajouter une intégration → Nanoleaf Remote**.
 4. Choisissez **Appairer avec le code d'appairage** et saisissez le code à 8 chiffres imprimé sur la télécommande. Validez, puis **tournez la télécommande en continu** quelques secondes : elle n'émet que lorsqu'elle est éveillée, et Home Assistant l'attend jusqu'à 30 s.
